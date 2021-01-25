@@ -22,6 +22,7 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 * [RDFLib](https://github.com/RDFLib/rdflib)
 * [Apache Jena](https://jena.apache.org/)
 * [cimpyorm](https://github.com/RWTH-IFHT/cimpyorm)
+* [CIMspark](https://github.com/derrickoswald/CIMSpark)
 * [PyCIM](https://github.com/rwl/PyCIM) - not active
 * [RDF_PARSER](https://github.com/Haigutus/USVDM/tree/master/Tools/RDF_PARSER)
 
