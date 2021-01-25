@@ -1,1 +1,42 @@
-a wiki, where to collect all interesting knowledge of CIM, CGMES formats and usage.
+_A wiki, where to collect interesting knowledge of data modelling, analyses, data exchange formats and concepts used in Energy sector, mostly CIM with it's profiles and usages._
+
+## Introduction to CIM
+* [Primer](https://www.epri.com/research/products/000000003002012477)
+* [EU Market Profiles](https://www.youtube.com/watch?v=j88Vgjk566g)
+
+## Concepts
+* [Process Scheduling](ProcessScheduling)
+* [Metadata](Metadata)
+* [Triplets](Triplets)
+
+## Examples
+* [Azure Digital Twin](AzureDigitalTwin_example)
+* [PQ Curve validation](PQCurve_validation)
+
+## Open source projects
+### Grid model validation
+* [CGMES OCL validator](https://github.com/rte-france/cgmes-ocl-validator)
+
+### Grid model parsing
+* [cimpyorm](https://github.com/RWTH-IFHT/cimpyorm)
+
+### Grid model analyses
+* [pandapower](https://github.com/e2nIEE/pandapower)
+
+### Data Exchange
+* [EDX](https://github.com/Haigutus/EDX)
+* [ECP](https://github.com/Haigutus/ECP)
+
+## Documentation and Resources
+* [ENTSO-E Market data](https://www.entsoe.eu/publications/electronic-data-interchange-edi-library/)
+* [ENTSO-E Grid data](https://www.entsoe.eu/digital/cim/cim-for-grid-models-exchange/)
+* [ENTSO-E Test Grid Models](https://www.entsoe.eu/Documents/CIM_documents/Grid_Model_CIM/TestConfigurations_packageCASv2.0.zip)
+* [ENTSO-E Role Model](https://www.entsoe.eu/digital/cim/role-models/)
+* [Energy Identification Codes](https://www.entsoe.eu/data/energy-identification-codes-eic/eic-approved-codes/)
+* [EDIGAS Market data](https://www.edigas.org/)
+
+
+
+
+
+
