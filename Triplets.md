@@ -1,0 +1,1 @@
+Here will be explanation how Triplets are the ultimate data structure because you can describe anything in a three column structure
