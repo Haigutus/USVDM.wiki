@@ -16,15 +16,14 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 ## Open source projects
 ### Grid model validation
 * [CGMES OCL validator](https://github.com/rte-france/cgmes-ocl-validator)
+* [TopBraid SHACL API](https://github.com/TopQuadrant/shacl)
 
-### Grid model parsing
+### Grid model parsing / storage
+* [RDFLib](https://github.com/RDFLib/rdflib)
+* [Apache Jena](https://jena.apache.org/)
 * [cimpyorm](https://github.com/RWTH-IFHT/cimpyorm)
 * [PyCIM](https://github.com/rwl/PyCIM) - not active
 * [RDF_PARSER](https://github.com/Haigutus/USVDM/tree/master/Tools/RDF_PARSER)
-
-
-* [RDFLib](https://github.com/RDFLib/rdflib)
-* [Apache Jena](https://jena.apache.org/)
 
 ### Grid model analyses
 * [MATPOWER](https://github.com/MATPOWER/matpower)
@@ -47,7 +46,7 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 * [CIM owl](https://ontology.tno.nl/IEC_CIM/)
 
 
-
+## Open Data
 
 
 
