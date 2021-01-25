@@ -20,6 +20,11 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 ### Grid model parsing
 * [cimpyorm](https://github.com/RWTH-IFHT/cimpyorm)
 * [PyCIM](https://github.com/rwl/PyCIM) - not active
+* [RDF_PARSER](https://github.com/Haigutus/USVDM/tree/master/Tools/RDF_PARSER)
+
+
+* [RDFLib](https://github.com/RDFLib/rdflib)
+* [Apache Jena](https://jena.apache.org/)
 
 ### Grid model analyses
 * [MATPOWER](https://github.com/MATPOWER/matpower)
@@ -31,6 +36,7 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 * [ECP](https://github.com/Haigutus/ECP)
 
 ## Documentation and Resources
+* [Linux Foundation Energy](https://www.lfenergy.org/projects/)
 * [CIM User Group](https://cimug.ucaiug.org/)
 * [ENTSO-E Market data](https://www.entsoe.eu/publications/electronic-data-interchange-edi-library/)
 * [ENTSO-E Grid data](https://www.entsoe.eu/digital/cim/cim-for-grid-models-exchange/)
