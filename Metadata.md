@@ -1,0 +1,1 @@
+Here will be explanation why and how metadata needs to be separated form data and how it can be done
