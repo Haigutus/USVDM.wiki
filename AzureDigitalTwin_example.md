@@ -16,8 +16,8 @@ Pipeline:
 RDFS -> DTLD;2
 
 References
-Generated definitions - https://github.com/Haigutus/USVDM/tree/master/Tools/RDF_PARSER/entsoe_v2.4.15_2014-08-07_DTDL_V2
-Code - https://github.com/Haigutus/USVDM/blob/master/Tools/RDF_PARSER/RDFS_to_AzureDTDL_V2.py
-RDFS CGMES 2.4.15 - https://www.entsoe.eu/digital/cim/cim-for-grid-models-exchange/
-Azure DT LD - https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md
-Azure DT sample explorer - https://github.com/Azure-Samples/digital-twins-explorer
+* Generated definitions - https://github.com/Haigutus/USVDM/tree/master/Tools/RDF_PARSER/entsoe_v2.4.15_2014-08-07_DTDL_V2
+* Code - https://github.com/Haigutus/USVDM/blob/master/Tools/RDF_PARSER/RDFS_to_AzureDTDL_V2.py
+* RDFS CGMES 2.4.15 - https://www.entsoe.eu/digital/cim/cim-for-grid-models-exchange/
+* Azure DT LD - https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md
+* Azure DT sample explorer - https://github.com/Azure-Samples/digital-twins-explorer
