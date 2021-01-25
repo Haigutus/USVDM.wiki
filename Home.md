@@ -22,19 +22,24 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 * [PyCIM](https://github.com/rwl/PyCIM) - not active
 
 ### Grid model analyses
+* [MATPOWER](https://github.com/MATPOWER/matpower)
 * [pandapower](https://github.com/e2nIEE/pandapower)
+* [PYPOWER](https://github.com/rwl/PYPOWER) - not active
 
 ### Data Exchange
 * [EDX](https://github.com/Haigutus/EDX)
 * [ECP](https://github.com/Haigutus/ECP)
 
 ## Documentation and Resources
+* [CIM User Group](https://cimug.ucaiug.org/)
 * [ENTSO-E Market data](https://www.entsoe.eu/publications/electronic-data-interchange-edi-library/)
 * [ENTSO-E Grid data](https://www.entsoe.eu/digital/cim/cim-for-grid-models-exchange/)
 * [ENTSO-E Test Grid Models](https://www.entsoe.eu/Documents/CIM_documents/Grid_Model_CIM/TestConfigurations_packageCASv2.0.zip)
 * [ENTSO-E Role Model](https://www.entsoe.eu/digital/cim/role-models/)
 * [Energy Identification Codes](https://www.entsoe.eu/data/energy-identification-codes-eic/eic-approved-codes/)
 * [EDIGAS Market data](https://www.edigas.org/)
+* [CIM owl](https://ontology.tno.nl/IEC_CIM/)
+
 
 
 
