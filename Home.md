@@ -19,6 +19,7 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 
 ### Grid model parsing
 * [cimpyorm](https://github.com/RWTH-IFHT/cimpyorm)
+* [PyCIM](https://github.com/rwl/PyCIM) - not active
 
 ### Grid model analyses
 * [pandapower](https://github.com/e2nIEE/pandapower)
