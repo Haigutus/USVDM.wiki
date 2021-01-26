@@ -46,6 +46,10 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 * [EDIGAS Market data](https://www.edigas.org/)
 * [CIM owl](https://ontology.tno.nl/IEC_CIM/)
 
+## Data Model Tools
+* [CimCotextor/CimSytaxgen](https://www.cimcontextor.net/index.php/downloads)
+* [CIMtool](https://wiki.cimtool.org/)
+
 
 ## Open Data
 
