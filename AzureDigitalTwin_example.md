@@ -12,12 +12,15 @@ CIM is Common Information Model used mainly for Electrical Grid data in EU an US
 7. Can't use url in the namespace of Classes/Interfaces, thus you have to convert to some urn format CIM namespace
 8. Upload is slow, there is no batch upload, thus upload of relatively small model ca 15 000 nodes and ca 24 000 edges takes around 12-15 min
 
+
 ### Pipeline:
 RDFS -> DTLD;2
 
 ### References
 * Generated definitions - https://github.com/Haigutus/USVDM/tree/master/Tools/RDF_PARSER/entsoe_v2.4.15_2014-08-07_DTDL_V2
-* Code - https://github.com/Haigutus/USVDM/blob/master/Tools/RDF_PARSER/RDFS_to_AzureDTDL_V2.py
-* RDFS CGMES 2.4.15 - https://www.entsoe.eu/digital/cim/cim-for-grid-models-exchange/
+* Schema Generation Code - https://github.com/Haigutus/USVDM/blob/master/Tools/RDF_PARSER/RDFS_to_AzureDTDL_V2.py
+* Data Upload Code - https://github.com/Haigutus/USVDM/blob/master/Tools/RDF_PARSER/Azure_DT_conection.py
+* Data Model RDFS - https://www.entsoe.eu/Documents/CIM_documents/Grid_Model_CIM/ENTSOE_CGMES_v2.4.15_04Jul2016_RDFS.zip
+* Test Data - https://www.entsoe.eu/Documents/CIM_documents/Grid_Model_CIM/TestConfigurations_packageCASv2.0.zip
 * Azure DT LD - https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md
 * Azure DT sample explorer - https://github.com/Azure-Samples/digital-twins-explorer
