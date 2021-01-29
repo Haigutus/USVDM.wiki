@@ -12,6 +12,11 @@ CIM is Common Information Model used mainly for Electrical Grid data in EU an US
 7. Can't use url in the namespace of Classes/Interfaces, thus you have to convert to some urn format CIM namespace
 8. Upload is slow, there is no batch upload, thus upload of relatively small model ca 15 000 nodes and ca 24 000 edges takes around 12-15 min
 
+### Result
+
+![56130-image](https://user-images.githubusercontent.com/11408965/106311290-907cfe00-626d-11eb-9923-7fc32920cd59.png)
+
+
 
 ### Pipeline:
 RDFS -> DTLD;2
