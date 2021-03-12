@@ -23,13 +23,18 @@ _A wiki, where to collect interesting knowledge of data modelling, analyses, dat
 * [Apache Jena](https://jena.apache.org/)
 * [cimpyorm](https://github.com/RWTH-IFHT/cimpyorm)
 * [CIMspark](https://github.com/derrickoswald/CIMSpark)
+* [cimpy](https://github.com/sogno-platform/cimpy)
 * [PyCIM](https://github.com/rwl/PyCIM) - not active
 * [RDF_PARSER](https://github.com/Haigutus/USVDM/tree/master/Tools/RDF_PARSER)
+
+### Grid model visualization
+* [pintura](https://github.com/sogno-platform/pintura)
 
 ### Grid model analyses
 * [MATPOWER](https://github.com/MATPOWER/matpower)
 * [pandapower](https://github.com/e2nIEE/pandapower)
 * [PYPOWER](https://github.com/rwl/PYPOWER) - not active
+* [pyvolt](https://github.com/sogno-platform/pyvolt)
 
 ### Data Exchange
 * [EDX](https://github.com/Haigutus/EDX)
